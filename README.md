@@ -14,6 +14,8 @@ python3 main.py                  # 저장소 실행
 python3 -m unittest              # 자동 테스트 17개
 python3 checks/check_limit.py    # 상한 유지 확인
 python3 checks/check_policy.py   # 보너스: LRU와 LFU 비교
+python3 checks/check_limit_size.py   # 상한 크기와 적중률
+python3 checks/check_overhead.py     # 실제 메모리와 used_memory 비교
 ```
 
 ## 더한 명령어
@@ -56,7 +58,7 @@ flowchart TD
 
 ## 문서
 
-- [설계 설명](docs/design.md): O(1) 갱신, 힙을 쓴 이유, 비우는 흐름, 경계 규칙, 파일 분리
+- [설계 설명](docs/design.md): O(1) 갱신, 힙을 쓴 이유, 비우는 흐름, 명령 처리 순서, 상한을 바꿀 때의 득실, 실제 메모리
 - [실행 화면](docs/run.md)
 - [상한 유지 확인 기록](docs/verification-limit.md)
 - [만료와 비우기 경계 규칙 확인 기록](docs/verification-expire.md)
