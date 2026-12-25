@@ -56,6 +56,7 @@ flowchart TD
 
 ## 문서
 
+- [설계 설명](docs/design.md): O(1) 갱신, 힙을 쓴 이유, 비우는 흐름, 경계 규칙, 파일 분리
 - [실행 화면](docs/run.md)
 - [상한 유지 확인 기록](docs/verification-limit.md)
 - [만료와 비우기 경계 규칙 확인 기록](docs/verification-expire.md)
